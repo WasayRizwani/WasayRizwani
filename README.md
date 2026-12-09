@@ -51,15 +51,6 @@ Before moving into cloud infrastructure I built and shipped Android apps and web
 
 </div>
 
-## Featured projects
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**Valio Trusted Gateway**](https://github.com/WasayRizwani/ValioTrustedGateway) | Secure gateway that lets external purchasing agents transact with a retailer: deterministic scope and spend checks, Ed25519-signed claims, WebAuthn approvals and a hash-chained audit log. Exposed over REST and MCP. | TypeScript · PostgreSQL · MCP |
-| [**Dialogue to App**](https://github.com/WasayRizwani/Dialogue-to-App) | Turns a product conversation into a requirements doc and component spec, then generates a live prototype with a multi-stage AI pipeline. | Python · LLMs |
-| [**Barcelona Archives System**](https://github.com/WasayRizwani/Barcelona-archives-system) | RAG application for searching historical archives with source-cited answers across OpenAI, Claude and Gemini. | Python · Qdrant · RAG |
-| [**Profit and Expense Tracker**](https://github.com/WasayRizwani/Profit-and-Expense-Tracker) | Dashboard for revenue, expenses, profit and sales trends. | TypeScript · React |
-
 ## Earlier work
 
 - **Remote Control App**, an Android app with 2M+ downloads ([Google Play](https://play.google.com/store/apps/details?id=com.universal.tv.remote.media))
