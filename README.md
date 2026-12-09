@@ -42,8 +42,12 @@ Before moving into cloud infrastructure I built and shipped Android apps and web
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=WasayRizwani&show_icons=true&hide_border=true&theme=default&count_private=true" alt="GitHub stats" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WasayRizwani&layout=compact&hide_border=true&theme=default" alt="Top languages" height="160" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WasayRizwani&theme=default" alt="GitHub profile details" width="49%" />
+<img src="https://streak-stats.demolab.com/?user=WasayRizwani&hide_border=true&theme=default" alt="GitHub streak" width="49%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WasayRizwani&theme=default" alt="Repos per language" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=WasayRizwani&theme=default" alt="Most used languages" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WasayRizwani&theme=default" alt="GitHub stats" width="32%" />
 
 </div>
 
